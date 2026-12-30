@@ -9,9 +9,21 @@
 [Magyar útmutató](#magyar) · [English guide](#english) · [Változások / Release notes](RELEASES.md) · [MIT](LICENSE)
 
 [Teljes forráskód / Full source code](downloads/Nova-Trainer-Blue-v0.7.0-source.zip)
- Screenshots / Képernyőképek
- <img width="502" height="870" alt="Screenshot 2026-12-30 174419" src="https://github.com/user-attachments/assets/036e70cf-322f-42ff-95f3-4a96784b4068" />
-<img width="484" height="860" alt="Screenshot 2026-12-30 174350" src="https://github.com/user-attachments/assets/defa617c-210d-44dd-9518-0c45ebaa6d82" />
+
+## 📸 Screenshots / Képernyőképek
+
+<table align="center">
+  <tr>
+    <th>🇭🇺 Magyar / Hungarian</th>
+    <th>🇬🇧 English / Angol</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="https://github.com/user-attachments/assets/defa617c-210d-44dd-9518-0c45ebaa6d82" alt="Nova Trainer Blue – Magyar menü" width="293" height="520" /></td>
+    <td align="center" valign="top"><img src="https://github.com/user-attachments/assets/036e70cf-322f-42ff-95f3-4a96784b4068" alt="Nova Trainer Blue – English menu" width="300" height="520" /></td>
+  </tr>
+</table>
+
+*Képernyőképek / Screenshots: v0.7.0-beta5.*
 
 ## Magyar
 
