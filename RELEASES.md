@@ -1,3 +1,29 @@
+# Nova Trainer Blue v0.7.1 Release
+
+## Magyar
+
+- GTA VI 01.003.002 támogatás hozzáadva.
+- Korábbi támogatás megtartva: 01.002.001 és 01.003.001.
+- Változatlan kék menü, HU/EN nyelv és minden korábbi funkció.
+- A 0.7.1 működését a felhasználó konzolon megerősítette.
+- A végleges ELF bitre pontosan azonos a sikeresen tesztelt ELF-fel.
+- Az eredeti kompatibilitási és Title ID-ellenőrzések megmaradtak.
+
+## English
+
+- Added GTA VI 01.003.002 compatibility.
+- Retained support for 01.002.001 and 01.003.001.
+- All existing features, blue theme and English/Hungarian language support remain unchanged.
+- The user reported successful console operation of 0.7.1.
+- The final release ELF is byte-identical to the tested ELF.
+- Existing compatibility and Title ID checks remain in place.
+
+See [README.md](README.md) for installation, controls and version-specific test status. See [SHA256SUMS.txt](SHA256SUMS.txt) for ELF integrity verification.
+
+**By Árpi**
+
+---
+
 # Nova Trainer Blue v0.7.0 Release
 
 ## Magyar
